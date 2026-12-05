@@ -16,8 +16,8 @@ Advent of code 26/
 
 | Day | Language | Links |
 | :--- | :--- | :--- |
-| Day 1 | Python | [Code](./Day1) · [Notes](#day-1) |
-| Day 2 | Python | [Code](./Day2) · [Notes](#day-2) |
+| Day 1 | Python | [Code](./Day1) · [Notes](#day-1-python) |
+| Day 2 | Python | [Code](./Day2) · [Notes](#day-2-python) |
 
 
 ## Progress and Notes
@@ -28,7 +28,7 @@ For this day, I had to find the 3 most common and then the 3 least common values
 ### Day 2 (Python)
 
 #### Part 1
-For Part 1, I had to calculate the sum of forward distances between characters in a repeating string (`roygbv`). For example, `'ro'` returns `6 + 1` (`'r'` to `'r'` is 6, `'r'` to `'o'` is 1). To do this, I found the index of the current character and the index of the next character. If the next index is less than or equal to the current one, the distance is `6 - current_index + next_index`; otherwise, the distance is simply `next_index - current_index`.
+For Part 1, I had to calculate the sum of forward distances between characters in a repeating string (`roygbv`). For example, `ro` returns `6 + 1` (`r` to `r` is 6, `r` to `o` is 1). To do this, I found the index of the current character and the index of the next character. If the next index is less than or equal to the current one, the distance is `6 - current_index + next_index`; otherwise, the distance is simply `next_index - current_index`.
 
 #### Part 2
 For Part 2, I had to rearrange the input string to maximize distance covered. To do this, I created a dictionary containing the amount of each character, checked downwards from a distance of 6 until I found an available character, decremented its count by 1, and appended it to the new sequence.
